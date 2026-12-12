@@ -1,0 +1,7 @@
+# macOS / Linux junk
+.DS_Store
+Thumbs.db
+desktop.ini
+# 本地试跑产物
+out/
+*.log
